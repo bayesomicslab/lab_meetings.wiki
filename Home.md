@@ -1,0 +1,1 @@
+The Bayesomics Lab (aka Aguiar Lab) (aka EL GATO Lab) stores its lab meeting notes in this Wiki.
